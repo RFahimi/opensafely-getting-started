@@ -1,21 +1,42 @@
-# opensafely-getting-started
+# OpenSAFELY: Getting Started
 
-[View on OpenSAFELY](https://jobs.opensafely.org/repo/https%253A%252F%252Fgithub.com%252Fopensafely%252Fopensafely-getting-started)
+## Overview
 
-Details of the purpose and any published outputs from this project can be found at the link above.
+This repository documents my completion of the official OpenSAFELY Getting Started tutorial as part of my self-directed professional development in reproducible health data science and electronic health records (EHR) analytics.
 
-The contents of this repository MUST NOT be considered an accurate or valid representation of the study or its purpose. 
-This repository may reflect an incomplete or incorrect analysis with no further ongoing work.
-The content has ONLY been made public to support the OpenSAFELY [open science and transparency principles](https://www.opensafely.org/about/#contributing-to-best-practice-around-open-science) and to support the sharing of re-usable code for other subsequent users.
-No clinical, policy or safety conclusions must be drawn from the contents of this repository.
+## Practical activities
 
-# About the OpenSAFELY framework
+- Configured an OpenSAFELY development environment using GitHub Codespaces.
+- Generated dummy patient-level datasets using ehrQL.
+- Defined the study population and extracted demographic variables.
+- Analysed and visualised synthetic data using Python.
+- Configured a reproducible analytical pipeline using YAML.
+- Used Git and GitHub for version control.
+- Successfully executed automated pipeline tests using GitHub Actions.
 
-The OpenSAFELY framework is a Trusted Research Environment (TRE) for electronic
-health records research in the NHS, with a focus on public accountability and
-research quality.
+## Reproducing the analysis
 
-Read more at [OpenSAFELY.org](https://opensafely.org).
+In the OpenSAFELY development environment, run:
 
-# Licences
-As standard, research projects have a MIT license. 
+`opensafely run generate_dataset`
+
+`opensafely run generate_report`
+
+## Data and privacy
+
+This project uses exclusively synthetic patient data for educational purposes. No real NHS patient records were accessed or analysed.
+
+## Acknowledgements
+
+This repository is based on the official OpenSAFELY research template and Getting Started tutorial.
+
+- Documentation: https://docs.opensafely.org/
+- Research template: https://github.com/opensafely/research-template
+
+## Author
+
+Reza Fahimi
+
+PhD Researcher, Warwick Medical School, University of Warwick
+
+December 2026
